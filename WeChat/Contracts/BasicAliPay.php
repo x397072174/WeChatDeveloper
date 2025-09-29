@@ -322,6 +322,24 @@ abstract class BasicAliPay
     }
 
     /**
+     * 生成支付GET请求URL
+     * @return string
+     */
+    protected function buildPayUrl()
+    {
+        // 构建查询字符串
+        $queryParams = [];
+        foreach ($this->options->get() as $key => $value) {
+            $queryParams[] = urlencode($key) . '=' . urlencode($value);
+        }
+        
+        // 组合网关和查询参数
+        $queryString = implode('&', $queryParams);
+        // 根据网关URL是否已包含查询参数决定使用?还是&
+        $separator = strpos($this->gateway, '?') !== false ? '&' : '?';
+        return $this->gateway . $separator . $queryString;
+    }
+    /**
      * 获取应用私钥内容
      * @return string
      */

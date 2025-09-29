@@ -46,4 +46,15 @@ class Wap extends BasicAliPay
         parent::applyData($options);
         return $this->buildPayHtml();
     }
+
+     /**
+     * 创建数据操作
+     * @param array $options
+     * @return string
+     */
+    public function applyUrl($options)
+    {
+        parent::applyData($options);
+        return $this->buildPayUrl();
+    }
 }

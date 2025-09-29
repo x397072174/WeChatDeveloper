@@ -1,13 +1,13 @@
 {
   "type": "library",
-  "name": "zoujingli/wechat-developer",
+  "name": "xiayuer/wechat-developer-github",
   "homepage": "https://thinkadmin.top",
   "description": "WeChat and Alipay Platform Development",
   "license": "MIT",
   "authors": [
     {
-      "name": "Anyon",
-      "email": "zoujingli@qq.com",
+      "name": "xiaoyuer",
+      "email": "397072174@qq.com",
       "homepage": "https://thinkadmin.top"
     }
   ],

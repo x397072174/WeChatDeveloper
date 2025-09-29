@@ -322,13 +322,14 @@ abstract class BasicAliPay
     }
 
     /**
-     * 生成支付GET请求URL
+     * 生成支付请求URL
      * @return string
      */
     protected function buildPayUrl()
     {
         // 构建查询字符串
         $queryParams = [];
+        
         foreach ($this->options->get() as $key => $value) {
             $queryParams[] = urlencode($key) . '=' . urlencode($value);
         }
